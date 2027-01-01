@@ -1,6 +1,6 @@
 # What was tested, and what was not
 
-Version 1.0.0. The zip offered for download has SHA-256: 558c4c637a28816881f921aa3c4d2615577c5afdf17f98e372cf9470e04d57bd
+Version 1.0.0. The zip offered for download has SHA-256: e0747f883883b592c60253d72b9a8b9516a558f3ff1bd2f1df4865cc1ab32bba
 
 | What | Where | How we know | Result | Date |
 |---|---|---|---|---|

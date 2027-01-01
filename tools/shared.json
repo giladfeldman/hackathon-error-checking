@@ -1,9 +1,9 @@
 {
  "version": "1.0",
  "files": {
-  "tools/check.py": "4e21381f751103fe36e81f7f6c921b1c126e0105615adfacac69173cc960e722",
+  "tools/check.py": "969d76e2e3270f38bae44bcbae7ace94fc0df17e49fd2394ad2d79e5edafdd82",
   "tools/words.json": "f2c3bbd726123caab66ba7d32021ce8cc554248edefdee4b079ba464627ad237",
-  "tools/build_zip.py": "3340d5313eb7f8f748325a5b59fa48575dc329b8beef410e4e5c954bd344019e",
+  "tools/build_zip.py": "a80644b8a61ca36468865ebbd5dc6917391bc2e9dfeaa3bd9ffbf0a1527b0260",
   "tools/word_copies.py": "3778d2bf5d551c6183c672e3215b42f407793121bba3be5c52904107c60f3c7e",
   "START-WINDOWS.cmd": "36e9e952e2b77265d4ebc89b0b8eaa2f5007760a7350807134e089c2bc0e6400",
   "START-MAC.command": "6f1fa965e616fd03c71625343fbca9859711ac3f4d114acc0ff48f7904e8d85e",
