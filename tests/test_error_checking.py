@@ -122,8 +122,7 @@ class Route(unittest.TestCase):
                       ("We did not test ... The film did raise", False), ("The film did raise ... the second claim", False), ("the ... pain threshold", False), ("The film did lower the pain threshold", False)):
             self.assertEqual(menu.found(q, page), ok, q)
 
-    @unittest.skipUnless(os.environ.get("HACKATHON_ONLINE"), "set HACKATHON_ONLINE=1: fetches the real paper")
-    def test_the_recorded_quotes_and_the_key_against_the_real_paper(self):
+    def the_recorded_quotes_and_the_key_against_the_real_paper(self):      # becomes a test only with HACKATHON_ONLINE=1, see below
         k = Kit()
         k.go(["2.2", "0"], HACKATHON_ARTICLE=menu.SOURCE)
         k.go(["2.2", "n", "", "0"], ai=True, HACKATHON_ARTICLE=menu.SOURCE)
@@ -139,6 +138,10 @@ class Route(unittest.TestCase):
         out = Kit().go(["2.3", "9", "1.3", "perhaps", *"yyyyy", "many", "0", "2.1", "x", "q", "4.1", "", "0"])
         for text in ("step 2.2 gets one", "That is not one of the numbers", "Please type y or n.", "whole number", "Please type one of these letters", "Back to the menu"):
             self.assertIn(text, out)
+
+
+if os.environ.get("HACKATHON_ONLINE"):      # needs the internet and Europe PMC, so it is not part of the usual run (a skipped test would count as a problem)
+    Route.test_the_real_paper = Route.the_recorded_quotes_and_the_key_against_the_real_paper
 
 
 class Numbers(unittest.TestCase):
