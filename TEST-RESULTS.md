@@ -9,7 +9,7 @@ Version 1.0.0. The zip offered for download has SHA-256: 8a89e98cab146d08c83b03e
 | Slides: automatic check; all 15 looked at as pictures | Windows 11, hidden PowerPoint | LOCAL-OS | passed | 2027-01-01 |
 | The recorded quotes, and what the key says about the real paper, looked up in the paper from Europe PMC | Windows 11, `HACKATHON_ONLINE=1` | LOCAL-OS | passed: 9 of 10 quotes stand there | 2027-01-01 |
 | `LEARN.md` followed by a beginner, with one live AI step | Windows 11, unpacked zip | SIMULATED-LEARNER, on the version before the last corrections | finished; 10 unclear points, 9 corrected, one is named in `TODO.md` | 2027-01-01 |
-| Start file, then the whole route, on the unpacked zip | fresh Mac and Windows computers | NOT RUN | | |
+| Start file, then every check and the whole route without an AI, on the unpacked zip; the AI steps with a stand-in | fresh computers at GitHub: Mac with an Apple chip (macOS 26), Mac with an Intel chip (macOS 15), Windows Server 2025. Python was there already | REAL-OS: the workflow `real-computers.yml`; the same zip | passed on all three | 2027-01-01 |
 | An AI step on a Mac | | NOT RUN | | |
 | In a class | | NOT RUN: two longer versions were used in classes | | |
 
