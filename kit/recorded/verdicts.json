@@ -1,0 +1,4 @@
+{"paper-A.txt": {"quotes_found": 5, "quotes": 5, "words": ["the degrees of freedom correctly match the reported sample size"]},
+ "paper-B.txt": {"quotes_found": 4, "quotes": 5, "words": ["impossible with 68 control participants"]},
+ "plan-A.txt": {"found": ["9 more who correctly guessed hypothesis", "mean of three of the five satisfaction items", "Tested with a linear regression"], "named_but_misjudged": ["use an appropriate alternative analysis"], "others_called_changed": 0},
+ "plan-B.txt": {"found": ["The 9 debriefing-guessers are an extra exclusion criterion", "the mean of three of the five satisfaction items", "the preregistered Welch t-test is neither reported nor mentioned", "VERDICT: PLAN TOO VAGUE"], "others_called_changed": 0}}

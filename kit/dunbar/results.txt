@@ -1,0 +1,28 @@
+22 test results from a real, published paper: the first part of its section Results (pages 4 and 5), in the order in which they stand there. The paper has more.
+It writes the degrees of freedom without brackets: t128 means t(128), F1,188 means F(1, 188).
+Dunbar, R. I. M., Teasdale, B., Thompson, J., Budelmann, F., Duncan, S., van Emde Boas, E., & Maguire, L. (2016). Emotional arousal when
+watching drama increases pain threshold and social bonding. Royal Society Open Science, 3, 160288. https://doi.org/10.1098/rsos.160288
+Free to read for everyone. Only the numbers are the authors'; the words in front of them are ours.
+
+ 1. feelings, drama film, good mood before and after | t128 = -4.98, p < .0001
+ 2. feelings, drama film, bad mood before and after | t128 = -11.66, p < .00001
+ 3. feelings, other films, good mood before and after | t67 = -2.61, p = .011
+ 4. feelings, other films, bad mood before and after | t67 = -2.25, p = .028
+ 5. good mood, before and after | F1,234 = 26.1, p < .001
+ 6. bad mood, before and after | F1,234 = 31.5, p < .001
+ 7. good mood, between the films | F1,234 = 1.88, p = .172
+ 8. bad mood, between the films | F1,234 = 47.0, p < .001
+ 9. good mood, change by film | F1,234 = 0.02, p = .887
+10. bad mood, change by film | F1,234 = 68.1, p < .001
+11. pain threshold before the film, between the films | F1,188 = 0.85, p = .359
+12. closeness before the film, between the films | F1,235 = 0.14, p = .711
+13. pain threshold, size of the group, drama film | F2,115 = 0.99, p = .374
+14. closeness, size of the group, drama film | F2,160 = 1.56, p = .214
+15. pain threshold, sex, drama film | F1,115 = 1.02, p = .314
+16. closeness, sex, drama film | F2,160 = 0.003, p = .955
+17. pain threshold, before and after | F1,188 = 0.63, p = .428
+18. pain threshold, between the films | F1,188 = 0.07, p = .789
+19. PAIN THRESHOLD, CHANGE BY FILM (the main test) | F1,188 = 3.37, p = .034
+20. closeness, before and after | F1,233 = 5.71, p = .018
+21. closeness, between the films | F1,233 = 0.12, p = .199
+22. CLOSENESS, CHANGE BY FILM (the main test) | F1,233 = 4.32, p = .020

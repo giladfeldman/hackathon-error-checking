@@ -1,0 +1,37 @@
+INVENTED: study, authors and numbers are made up for teaching. From MetaScienceArena (https://metasciencearena.app), task pdv3-t6-4-s0.
+
+Assortment size and satisfaction with a chosen option
+
+ABSTRACT
+
+Choosing from a large assortment is sometimes said to lower satisfaction with the option finally chosen. In a preregistered experiment (N = 240), we compared the 6-option and 30-option conditions on choice satisfaction. We found a difference between conditions in the predicted direction. We discuss what this means for research in consumer psychology.
+
+INTRODUCTION
+
+Choosing from a large assortment is sometimes said to lower satisfaction with the option finally chosen. Meta-analyses suggest the average choice-overload effect is close to zero but varies with the decision context. Building on this work, we predicted that participants choosing from 6 options would report higher choice satisfaction than participants choosing from 30 options (H1). In an exploratory analysis, we examined whether maximising tendency is related to choice satisfaction.
+
+METHOD
+
+Participants
+
+In total, 275 people took part; after exclusions, 240 participants remained, the preregistered target.
+
+Design and procedure
+
+The design had 2 between-subjects conditions (30-option and 6-option). Participants chose one coffee from either 6 or 30 descriptions and then rated how satisfied they were with their choice.
+
+Measures
+
+The primary outcome, choice satisfaction, was the mean of three of the five satisfaction items. We also measured decision difficulty. Maximising tendency was measured after the main task.
+
+Data analysis
+
+We excluded 26 participants who failed an attention check or finished in under a third of the median time, and 9 more who correctly guessed the study's hypothesis at debriefing. Scale scores were computed from the answered items for participants missing up to one fifth of the items (7 missing values in total). Scores were computed as described under Measures, with no further transformation. H1 was tested with a linear regression of the outcome on condition, controlling for age, gender and decision difficulty. Because the outcome was skewed, we additionally report a bootstrapped test (5,000 resamples).
+
+RESULTS
+
+On choice satisfaction, the 6-option condition scored higher (M = 5.34, SD = 1.06) than the 30-option condition (M = 5.00, SD = 1.04). The difference was statistically significant, b = 0.34, t(235) = 2.48, p = .014, d = 0.32, 95% CI [0.07, 0.57]. The bootstrapped 95% CI for the difference in means (5,000 resamples) was [0.06, 0.62]. In the exploratory analysis, maximising tendency was associated with choice satisfaction (r(238) = -.20, p = .002).
+
+DISCUSSION
+
+This study found a difference between conditions in the predicted direction. The effect estimate is imprecise, and a larger replication would narrow it.

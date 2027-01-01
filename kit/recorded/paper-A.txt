@@ -1,0 +1,24 @@
+1. How people got into the groups:
+QUOTE: "Participants were solicited separately for the two series of films with different advertisements, and were not aware of the alternative or the hypothesis being tested."
+- Is it a problem: Yes, participants were not randomly assigned to conditions; instead, they were solicited separately for the two different film series using different advertisements.
+- What does it do to the main claim: It introduces potential self-selection bias and baseline confounding between the experimental and control groups, weakening causal claims about the film manipulation.
+
+2. Whether people were tested together, and whether the analysis takes that into account:
+QUOTE: "Participants were always tested in groups of four or five and were retested post-experiment in the same groups."
+- Is it a problem: Yes, participants within the same testing groups are not independent observations, creating nested data.
+- What does it do to the main claim: Failing to account for group clustering (e.g., using random intercepts for testing groups or cluster-robust standard errors) risks inflated Type I error rates, falsely supporting the main claim.
+
+3. Who was left out, by which rule, and whether the rule was set before:
+QUOTE: "Although none of the variables differed significantly from normality (Kolmogorov–Smirnov, p > 0.05), five individual scores in the experimental condition and two in the control condition were more than 3 s.d. from their respective means on the pain threshold or IOS ( figure 2 ), and, following convention, these values were excluded from all analyses except for the distributional analyses (figures 1 and 2 )."
+- Is it a problem: Yes, data points were excluded based on post-hoc trimming (> 3 s.d. from the mean) rather than a pre-registered exclusion rule.
+- What does it do to the main claim: Post-hoc data exclusion of outliers can capitalize on sample noise and artificially inflate statistical significance, potentially bolstering a false positive main claim.
+
+4. One-sided tests, and how the authors justify them:
+QUOTE: "Note that in the case of the experimental condition our hypothesis is explicitly directional: a significant reduction in pain threshold after watching the film Stuart would be at least as strong evidence against the endorphin hypothesis as a non-significant result."
+- Is it a problem: Using 1-tailed tests halves the p-value threshold for significance, increasing the risk of false positives if directionality is flexible.
+- What does it do to the main claim: It makes it easier to reach statistical significance for the predicted directional effect, helping to support the main claim.
+
+5. Whether the numbers in the brackets of the tests (degrees of freedom) fit the number of people:
+QUOTE: "Watching Stuart resulted in a significant reduction in positive affect ( figure 1 a; mean change Δ = −1.36: matched pairs t-tests, t128 = −4.98, p < 0.0001) and a very substantial increase in negative affect ( figure 1 b; mean Δ = +2.75: t128 = −11.66, p < 0.00001)"
+- Is it a problem: No, for $t_{128}$, degrees of freedom equal $N - 1 = 129 - 1 = 128$, which fits the sample size of $N = 129$.
+- What does it do to the main claim: It is fine; the degrees of freedom correctly match the reported sample size and do not affect the main claim.

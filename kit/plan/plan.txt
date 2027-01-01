@@ -1,0 +1,25 @@
+INVENTED: study, authors and numbers are made up for teaching. From MetaScienceArena (https://metasciencearena.app), task pdv3-t6-4-s0.
+
+Preregistration: Assortment size and satisfaction with a chosen option
+
+Registered on the Open Science Framework before data collection.
+
+1. HYPOTHESES
+
+H1: We predict that participants choosing from 6 options will report higher choice satisfaction than participants choosing from 30 options. Exploratory question: we will examine whether maximising tendency is related to choice satisfaction; we make no directional prediction.
+
+2. DESIGN
+
+Participants will be randomly assigned to one of two between-subjects conditions: 6-option or 30-option. In all conditions, participants will choose one coffee from either 6 or 30 descriptions and then rate how satisfied they were with their choice.
+
+3. SAMPLING PLAN
+
+Data collection will stop as soon as 240 participants have met all inclusion and exclusion criteria. An a priori power analysis indicated that 240 participants (120 per condition) give 80% power to detect d = 0.36 for the focal contrast (two-tailed α = .05).
+
+4. VARIABLES
+
+The primary outcome is choice satisfaction, measured as the mean of five satisfaction items rated from 1 to 7. Decision difficulty will be measured as a secondary outcome. Maximising tendency will be measured after the main task.
+
+5. ANALYSIS PLAN
+
+We will exclude participants who fail either of the two attention checks or who complete the study in less than one third of the median completion time. If a participant misses no more than 20% of the items of a scale, the scale score will be the mean of the answered items; otherwise the score will be treated as missing and the participant removed from analyses of that scale. The outcome will be scored as described under Variables; no further transformation will be applied. H1 will be tested with Welch's t-test comparing the 6-option and 30-option conditions, two-tailed, with α = .05. If the assumptions of the primary test are violated, we will use an appropriate alternative analysis.

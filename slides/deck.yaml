@@ -1,0 +1,164 @@
+title: "Error-checking: a flag is a question"
+file: deck
+slides:
+  - kind: opening
+    time: 6 min
+    title: Who checks the numbers in a paper?
+    subtitle: "A hackathon about programs, AIs and your own eyes"
+    notes: >
+      Welcome. Do not explain the topic yet: the first short task shows what learners think now. Hand it out at once, six minutes, alone, no AI.
+      Say one thing only: today we look at numbers, not at people. Most wrong numbers are slips.
+  - kind: question
+    time: 1 min
+    title: The paper says .03. A program says .236
+    body:
+      - big: {value: "t(48) = 1.20", size: 80}
+      - text: {text: "\"The two groups differed, p = .03.\" From the first short task.", size: 26}
+    notes: >
+      Ask: is this an error, and whose? Could the program be wrong? Let two or three people answer, and do not decide. Leave the sentence on the board; the last slide
+      comes back to it.
+  - kind: goals
+    time: 1 min
+    title: What you will be able to do
+    body:
+      - table: [[You can, You show it by], [find numbers that do not fit, "a list, next to what a program saw"], [check what an AI says about a paper, "three points looked up, with the page"], [say what it does to the claim, "a verdict with two reasons, and a question"]]
+    notes: >
+      Read the three lines. Nobody writes code today. Somebody who has never seen a t-test pairs up with somebody who has; the errors can be found with adding and comparing.
+  - kind: predict
+    time: 2 min
+    title: Before you look, three guesses
+    body:
+      - pairs:
+          - [Planted, "5 errors in a short paper: you find ___, a program ___"]
+          - [Real, "22 test results from a real paper: the program flags ___"]
+          - [Quoted, "10 quotes by an AI: ___ really stand in the paper"]
+    notes: >
+      Everyone writes the numbers in the notes file under 1.1. Do not comment on the guesses. Learning alone: write them down too, there is nothing to compare with otherwise.
+  - kind: do
+    time: 12 min
+    title: "Part 1: find the five errors"
+    body:
+      - steps:
+          - [Read, "one page, nine results"]
+          - [Compare, "numbers with numbers, words with numbers"]
+          - [Write, "what does not fit, and why"]
+    finish: "**Done: your own list.**"
+    notes: >
+      Step 1.1 of the guide, alone and silent, no AI. Whoever is stuck after five minutes asks three questions of each result: does p fit, does the number of people fit, does the
+      abstract say the same? The menu works out a p value when one types a test result.
+  - kind: do
+    time: 5 min
+    title: Now a program reads it
+    body:
+      - steps:
+          - [Run, "it works out every p value"]
+          - [Look up, "three flags, in the paper"]
+          - [Count, "you, the program, false alarms"]
+    finish: "**Done: you know what it cannot see.**"
+    notes: >
+      Steps 1.2 and 1.3 of the guide. One of the three flags is no error: the paper explains it in the method. Ask who found it before the menu told them.
+  - kind: reveal
+    time: 3 min
+    title: It sees two of the five
+    body:
+      - table: [["Planted error", "The program"], ["two p values that do not fit their test", "**flags both**"], ["a test with 150 people in a study of 120", "sees nothing: p fits"], ["an average that whole numbers cannot give", "does not read it"], ["an abstract that says more than the results", "does not read it"]]
+    foot: "Invented paper of this hackathon. The program also raised 1 false alarm: a planned one-sided test"
+    notes: >
+      Ask the class who found the last three, and how. The program never gets tired and checks every line, people ask whether it makes sense. Neither does the other's job.
+      The usual wrong belief: no flag means no error.
+  - kind: do
+    time: 13 min
+    title: "Part 2: a real paper, four flags"
+    body:
+      - steps:
+          - [Open, "the paper, free for all"]
+          - [Find, "the sentence behind each flag"]
+          - [Decide, "what it does to the claim"]
+    finish: "**Done: four flags, four decisions.**"
+    foot: "Dunbar et al. (2016), Royal Society Open Science, 3, 160288. doi.org/10.1098/rsos.160288"
+    notes: >
+      Step 2.1 of the guide. The question of the paper: does an emotional film raise the pain threshold and bring people closer? 18 of 22 results fit. Three flags look like
+      slips. Say again that the authors share their data. Late: results 16 and 19 only.
+  - kind: reveal
+    time: 3 min
+    title: One flag that matters
+    split: 50
+    left:
+      - big: {value: ".034", text: "one-sided, as the paper tested it", size: 88}
+    right:
+      - big: {value: ".068", text: "two-sided, as the authors also print", size: 88}
+    foot: "Dunbar et al. (2016), pages 5 and 9: F1,188 = 3.37, one of two main results"
+    notes: >
+      Nobody made a mistake in the calculation. The question is when the direction was decided, and the paper does not say that it was written down before. Ask for both sides: the authors' reason is on page 3.
+      The other main result stays below .05 in both ways.
+  - kind: do
+    time: 12 min
+    title: An AI reads it. You check the AI
+    body:
+      - steps:
+          - [Ask, "five points, each with a quote"]
+          - [Look up, "a program finds the quotes"]
+          - [Read, "three points, in the paper"]
+    finish: "**Done: you know which points hold.**"
+    notes: >
+      Steps 2.2 and 2.3 of the guide. The AI needs 1 to 5 minutes; meanwhile learners read the section Material and methods themselves. Late: answer n in step 2.2 and use the recorded answer. Ask for the
+      point that matters most, not for the longest list.
+  - kind: check
+    time: 2 min
+    title: Every quote is there. Is the AI right?
+    body:
+      - text: {text: "It quotes \"t128 = -4.98\" and says: this fits the 129 people of the study.", size: 26}
+      - pairs:
+          - [A, "yes, the quote is in the paper"]
+          - [B, "no, 169 people watched the film"]
+          - [C, "yes, 128 and 1 make 129"]
+    foot: "Recorded answer of a free AI, January 2027"
+    notes: >
+      Everyone shows A, B or C. The answer is B. The AI worked out the 129 from the test itself and then found that the two agree. The quote is real, the sum is right, and the conclusion is wrong: the paper
+      says 169, and t128 is probably a typing error for t168.
+  - kind: do
+    time: 15 min
+    title: "Part 3: the plan and the paper"
+    body:
+      - steps:
+          - [Compare, "alone, ten minutes"]
+          - [Ask, "an AI, same two files"]
+          - [Count, "found, missed, to look up"]
+    finish: "**Done: what changed, and who was told.**"
+    notes: >
+      Steps 3.1 and 3.2 of the guide. The study is invented. Hint for those who are stuck: add up the people. 275 took part and 26 were left out as planned, which leaves 249, not 240.
+  - kind: idea
+    time: 2 min
+    title: Changing a plan is fine. Silence is not
+    body:
+      - pairs:
+          - [Said, "\"unlike our plan, because ...\": the reader can judge"]
+          - [Not said, "the reader takes it for the plan"]
+          - [Too vague, "\"an appropriate analysis\": anything fits"]
+    notes: >
+      Ask for a good reason to leave a plan: somebody was under age, a machine broke. The usual wrong belief is that every change is cheating. The third line is easy to miss,
+      because nothing seems to have changed. Easy to miss, too: a planned outcome without a result.
+  - kind: do
+    time: 5 min
+    title: "Part 4: a verdict and a question"
+    body:
+      - steps:
+          - [Judge, "high, medium or low support"]
+          - [Say why, "two findings, each with a page"]
+          - [Ask, "the authors, in a friendly way"]
+    finish: "**Done: a question you would like to get.**"
+    notes: >
+      Step 4.1 of the guide. It is an exercise, nobody sends anything. Read two questions aloud and ask the class: would you answer this? "Did you decide this before you saw the data?" is a good question.
+      "Why did you hide this?" is not.
+  - kind: reflect
+    time: 8 min
+    title: Where was the AI wrong? How did you know?
+    body:
+      - pairs:
+          - [Name one, "error, or a point you checked"]
+          - [Say how, "you checked: page, sum or plan"]
+          - [Decide, "what you do before you call it an error"]
+    foot: "Free to use, change and share (AGPL-3.0)  ·  scirenity.com"
+    notes: >
+      Second short task first, six minutes alone. Then this slide. "It looked wrong" is not a check; the page or the sum is. Then return to the sentence on the board: the number does not fit, and
+      what it means we only know when we ask.

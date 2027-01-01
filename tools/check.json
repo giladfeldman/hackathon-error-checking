@@ -1,0 +1,60 @@
+{
+ "name": "error-checking",
+ "version": "1.0.0",
+ "learner_docs": [
+  "LEARN.md",
+  "tasks/before.md",
+  "tasks/after.md",
+  "answers/tasks-key.md",
+  "answers/steps-key.md"
+ ],
+ "sites": [
+  "scirenity.com",
+  "github.com",
+  "opencode.ai",
+  "orcid.org",
+  "doi.org",
+  "statcheck.io",
+  "escimate.app",
+  "metasciencearena.app",
+  "creativecommons.org",
+  "ebi.ac.uk"
+ ],
+ "video": "",
+ "not_supported": {},
+ "allow": [
+  {
+   "check": "named-files",
+   "file": "LEARN.md",
+   "text": "my-work/ai-paper.txt",
+   "reason": "the kit makes this file while you work"
+  },
+  {
+   "check": "named-files",
+   "file": "LEARN.md",
+   "text": "my-work/MY-RESULTS.txt",
+   "reason": "the kit makes this file while you work"
+  },
+  {
+   "check": "named-files",
+   "file": "TEACH.md",
+   "text": "my-work/MY-RESULTS.txt",
+   "reason": "the kit makes this file while you work"
+  }
+ ],
+ "tests": [
+  {
+   "name": "kit",
+   "cmd": [
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+   ],
+   "timeout": 900
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+INVENTED: study, authors and numbers are made up for this hackathon. Somebody planted five errors.
+
+An evening walk, sleep, and memory for words
+============================================
+
+Abstract
+People often say that a walk clears the head. 120 adults were randomly assigned to walk for 30 minutes in the evening or to sit and read.
+Those who had walked slept longer and remembered more words the next morning. An evening walk helps people to sleep and to remember.
+
+Method
+60 people walked and 60 sat and read. Nobody dropped out. All results below come from these 120 people, unless we say otherwise. The next
+morning they wrote down as many of 30 words as they could. Before the study we had written down one directed prediction, to be tested
+one-sided: walkers fall asleep faster. All other tests are two-sided, with a limit of .05.
+
+Results
+ 1. Sleep. Walkers slept 431 minutes (SD = 41), the others 412 (SD = 44), t(118) = 2.45, p = .016.
+ 2. Falling asleep. As predicted, walkers fell asleep faster, t(118) = 1.75, p = .041 (one-sided).
+ 3. Memory. Walkers remembered 14.2 words (SD = 4.1), the others 13.1 (SD = 4.0), t(118) = 1.49, p = .139.
+ 4. Mood. The effect of walking on mood differed between men and women, F(1, 116) = 2.41, p = .032.
+ 5. Steps and sleep. People who had taken more steps that day slept longer, r(118) = .21, p = .021.
+ 6. Time of the walk. Walkers and readers did not differ in the hour they chose (early, middle, late), chi2(2, N = 120) = 7.31, p = .26.
+ 7. Phone. Walkers spent less time on their phone in bed, t(148) = 2.20, p = .029.
+ 8. Tiredness. 20 people used an alarm clock. Each gave one whole number from 1 (not tired) to 7 (very tired); their average was 3.47.
+ 9. Age. Sleep did not differ between three age groups, F(2, 117) = 0.84, p = .434.

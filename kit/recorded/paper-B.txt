@@ -1,0 +1,24 @@
+1. How people got into the groups
+QUOTE: Participants were solicited separately for the two series of films with different advertisements, and were not aware of the alternative or the hypothesis being tested.
+Problem: yes. Assignment was not randomised: two separately advertised series, with the experimental series run first and the control series afterwards, and the viewing groups were not wholly composed of strangers (only 74/169 = 44% recognised nobody; experimental groups ranged 2–49, mean 11.3, versus control 12–20, mean 16.7).
+Effect on the main claim: condition is confounded with recruitment, time and group composition, so the between-film difference in pain threshold and IOS cannot be attributed to the film alone.
+
+2. Whether people were tested together, and whether the analysis takes that into account
+QUOTE: Participants were always tested in groups of four or five and were retested post-experiment in the same groups.
+Problem: yes. People watched the film together in groups and were tested together in groups of four or five, but the analyses treat every participant as independent (paired t-tests; mixed-model F tests with dfs such as F1,188); group size is only tested as a factor and no random effect or clustering adjustment for viewing group or wall-sit group is reported.
+Effect on the main claim: ignoring the clustering makes the standard errors and p values too small (the independent units are the roughly 19 viewing groups, not the 237 people), so the key interaction p = 0.034 is likely overstated and the main claim is not securely supported by these tests.
+
+3. Who was left out, by which rule, and whether the rule was set before
+QUOTE: Although none of the variables differed significantly from normality (Kolmogorov–Smirnov, p > 0.05), five individual scores in the experimental condition and two in the control condition were more than 3 s.d. from their respective means on the pain threshold or IOS ( figure 2 ), and, following convention, these values were excluded from all analyses except for the distributional analyses (figures 1 and 2 ).
+Problem: yes. The Methods also describe taking a random half of the large experimental groups for the wall-sit (47 of 92), one refusal and one incomplete IOS; the 3 s.d. rule was applied after a normality check, is justified only as "following convention", and no pre-registration or advance rule is stated.
+Effect on the main claim: the headline tests drop 5 experimental and 2 control outcomes without reporting the same tests with them retained; the paper places the five experimental outliers on the upper right (high pain/high IOS), which would make excluding them conservative for the experimental effect, but the paper does not show that the p = 0.034 interaction survives their retention, so the claim cannot be checked.
+
+4. One-sided tests, and how the authors justify them
+QUOTE: Note that in the case of the experimental condition our hypothesis is explicitly directional: a significant reduction in pain threshold after watching the film Stuart would be at least as strong evidence against the endorphin hypothesis as a non-significant result.
+Problem: partly. The direction is stated in the Introduction and the justification fits a within-condition test against zero, but one-tailed tests were also used for the between-film interaction ("in the predicted direction": pain F1,188 = 3.37, p = 0.034; IOS F1,233 = 4.32, p = 0.020) and for path coefficients (p = 0.007 1-tailed); no pre-registration is reported.
+Effect on the main claim: the direct pain interaction is p = 0.034 one-tailed (about 0.068 two-tailed), so by the paper's own default two-tailed rule the central contrast would not reach 0.05; the one-tailed choice is not independently verifiable and the main claim is fragile.
+
+5. Whether the degrees of freedom fit the number of people
+QUOTE: Nor were the differences in change pain threshold and change in IOS across groups of different size significant in the control condition (pain: F2,65 = 0.18, p = 0.834; IOS: F9,113 = 0.08, p = 0.924).
+Problem: yes. F9,113 implies 9 groups and 123 error df (N = 123), impossible with 68 control participants; elsewhere t128 for the experimental PANAS check implies 129 people rather than 169, sex is reported as F2,160 (2 numerator df for a two-level factor), and the main pain interaction F1,188 implies about 190 analysed against about 184 expected after the stated exclusions (118 experimental + 66 control), while the IOS mixed models F1,235/F1,233 imply 237/235 people versus about 229 after exclusions.
+Effect on the main claim: the dfs cannot be traced to the reported sample and exclusion rule (mixed-model dfs may be approximate, but F9,113 and F2,160 cannot be), so it is unclear whether the key p values were computed on the stated sample or include the excluded outliers, and the main claim cannot be verified from the paper.
