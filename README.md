@@ -50,6 +50,6 @@ This software is licensed under the [GNU Affero General Public License v3.0](LIC
 
 **How to cite.** If you use this software in research, please cite it. GitHub's *Cite this repository* button (from [CITATION.cff](CITATION.cff)) gives APA and BibTeX. In APA style:
 
-> Feldman, G. (2026). *Error-checking: a flag is a question* (Version 1.0.0) [Computer software]. https://github.com/giladfeldman/hackathon-error-checking
+> Feldman, G. (2027). *Error-checking: a flag is a question* (Version 1.0.0) [Computer software]. https://github.com/giladfeldman/hackathon-error-checking
 
 <!-- license-citation:end -->
